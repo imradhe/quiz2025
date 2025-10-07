@@ -1,0 +1,255 @@
+{
+  "": {
+    "path": "views/index.php",
+    "pattern": null
+  },
+  "test": {
+    "path": "views/erroes/test.php",
+    "pattern": "/^[a-z][a-z0-9_.]{1,19}+$/"
+  },
+  "test/register": {
+    "path": "views/errors/404.php",
+    "pattern": "/^[a-z][a-z0-9_.]{1,19}+$/"
+  },
+  "login": {
+    "path": "views/auth/login.php",
+    "pattern": null
+  },
+  "auth/register": {
+    "path": "views/auth/register.php",
+    "pattern": null
+  },
+  "status": {
+    "path": "views/errors/404.php",
+    "pattern": null
+  },
+  "getcertificate": {
+    "path": "views/errors/404.php",
+    "pattern": null
+  },
+  "register": {
+    "path": "views/register/index.php",
+    "pattern": null
+  },
+  "register/individual": {
+    "path": "views/register/individual/menu.php",
+    "pattern": null
+  },
+  "register/individual/participant": {
+    "path": "views/register/individual/create.php",
+    "pattern": null
+  },
+  "register/individual/team": {
+    "path": "views/errors/404.php",
+    "temp_path": "views/register/individual/add.php",
+    "pattern": null
+  },
+  "register/school": {
+    "path": "views/register/school/index.php",
+    "pattern": null
+  },
+  "logout": {
+    "path": "views/auth/logout.php",
+    "pattern": null
+  },
+
+  "admin": {
+    "path": "views/admin/index.php",
+    "pattern": null
+  },
+
+  "admin/participants/{id}": {
+    "path": "views/admin/edit.php",
+    "pattern": "/^[a-z][a-z0-9_.]{1,19}+$/"
+  },
+
+  "admin/participants/{id}/delete": {
+    "path": "views/admin/delete.php",
+    "pattern": "/^[a-z][a-z0-9_.]{1,19}+$/"
+  },
+
+  "admin/results/{teamId}/{round}/delete": {
+    "path": "views/admin/results/delete.php",
+    "pattern": "/^[a-z][a-z0-9_.]{1,19}+$/"
+  },
+
+  "admin/all": {
+    "path": "views/admin/all.php",
+    "pattern": null
+  },
+
+  "admin/verified": {
+    "path": "views/admin/verified.php",
+    "pattern": null
+  },
+
+  "admin/pending": {
+    "path": "views/admin/pending.php",
+    "pattern": null
+  },
+
+  "admin/inactive": {
+    "path": "views/admin/inactive.php",
+    "pattern": null
+  },
+
+  "admin/teams": {
+    "path": "views/admin/teams.php",
+    "pattern": null
+  },
+
+  "admin/bulk": {
+    "path": "views/admin/bulk.php",
+    "pattern": null
+  },
+
+  "admin/bulkInsert": {
+    "path": "views/admin/bulkInsert.php",
+    "pattern": null
+  },
+  
+  "admin/bulk/update": {
+    "path": "views/admin/bulkUpdate.php",
+    "pattern": null
+  },
+  "admin/participant/register": {
+    "path": "views/admin/create.php",
+    "pattern": null
+  },
+
+  "admin/participant/team": {
+    "path": "views/admin/add.php",
+    "pattern": null
+  },
+
+  "admin/schools": {
+    "path": "views/admin/schools/index.php",
+    "pattern": null
+  },
+
+  "admin/school/new": {
+    "path": "views/admin/schools/new.php",
+    "pattern": null
+  },
+  "admin/schools/{id}": {
+    "path": "views/admin/schools/view.php",
+    "pattern": "/^[a-z0-9_.-]+$/"
+  },
+
+  "admin/schools/{id}/edit": {
+    "path": "views/admin/schools/edit.php",
+    "pattern": "/^[a-z0-9@._-]+$/"
+  },
+
+  "admin/schools/{id}/delete": {
+    "path": "views/admin/schools/delete.php",
+    "pattern": "/^[a-z0-9_.-]+$/"
+  },
+
+  "admin/results": {
+    "path": "views/admin/results/index.php",
+    "pattern": null
+  },
+
+   "admin/results/participants": {
+    "path": "views/admin/results/participants.php",
+    "pattern": null
+  },
+
+  "admin/results/{round}": {
+    "path": "views/admin/results/template.php",
+    "pattern": null
+  },
+
+   "admin/result/add": {
+    "path": "views/admin/addresults.php",
+    "pattern": null
+  },
+
+
+  "certificate": {
+    "path": "views/errors/404.php",
+    "pattern": null
+  },
+  
+  "results": {
+    "path": "views/errors/404.php",
+    "pattern": null
+  },
+
+  "results/participants": {
+    "path": "views/errors/404.php",
+    "pattern": null
+  },
+
+  "results/{round}": {
+    "path": "views/errors/404.php",
+    "pattern": null
+  },
+
+  
+  "admin/users": {
+    "path": "views/admin/users/index.php",
+    "pattern": null
+  },
+  
+  "admin/users/passwords": {
+    "path": "views/admin/users/passwords.php",
+    "pattern": null
+  },
+  
+  "admin/users/deleted": {
+    "path": "views/admin/users/deleted.php",
+    "pattern": null
+  },
+
+  "admin/users/add": {
+    "path": "views/admin/users/add.php",
+    "pattern": null
+  },
+  "admin/users/edit": {
+    "path": "views/admin/users/edit.php",
+    "pattern": null
+  },
+
+  "admin/users/delete": {
+    "path": "views/admin/users/delete.php",
+    "pattern": null
+  },
+
+
+  "admin/user/password": {
+    "path": "views/admin/password.php",
+    "pattern": null
+  },
+
+
+  "migrate": {
+    "path": "views/migrate.php"
+  },
+  "api/example": {
+    "path": "views/api/example.php",
+    "pattern": null
+  },
+  "api/logs": {
+    "path": "views/api/logs.php",
+    "pattern": null
+  },
+  "api/test": {
+    "path": "views/api/test.php",
+    "pattern": null
+  },
+
+  "api/login": {
+    "path": "views/api/login.php",
+    "pattern": null
+  },
+  "api/logout": {
+    "path": "views/api/logout.php",
+    "pattern": null
+  },
+  "api/routes": {
+    "path": "views/api/routes.php",
+    "pattern": null
+  }
+}
