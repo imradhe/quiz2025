@@ -160,15 +160,7 @@ $(document).ready(function () {
 
   // Your web app's Firebase configuration
   // For Firebase JS SDK v7.20.0 and later, measurementId is optional
-  const firebaseConfig = {
-    apiKey: "AIzaSyCUcE5HscDaYXQtY310HWcKYcL3hzmzv_c",
-    authDomain: "yuvajana-samiti.firebaseapp.com",
-    projectId: "yuvajana-samiti",
-    storageBucket: "yuvajana-samiti.appspot.com",
-    messagingSenderId: "842044946233",
-    appId: "1:842044946233:web:9a9a8a72f89ecb3ef95ae8",
-    measurementId: "G-7VZPZX1C6E"
-  };
+
 
   // Initialize Firebase
   const app = initializeApp(firebaseConfig);
